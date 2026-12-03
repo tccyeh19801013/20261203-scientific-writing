@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three Keys to Scientific Writing｜雙語課程 英語文法 × 科學寫作</title>
+<meta name="description" content="2026/12/03 星期四雙語課程：用英文文法描述實驗、解釋結果——時態、語態、因果關係。">
+<style>
+  :root{
+    /* 配色取自課堂投影片（Three Keys to Scientific Writing）的青綠色系 */
+    --bg:#f3f8f8; --paper:#ffffff; --ink:#1f3a40; --muted:#5d7a80;
+    --teal:#3b8c97; --teal-dark:#2a6670; --mint:#dcefee; --line:#c9e1e1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif;line-height:1.75}
+  a{color:var(--teal-dark)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:56px 0 28px}
+  .eyebrow{font-size:.85rem;letter-spacing:.12em;color:var(--teal);font-weight:700;text-transform:uppercase}
+  h1{font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.25;margin:.3em 0 .2em}
+  .sub{color:var(--muted);font-size:1.05rem;margin:0}
+  .goal{margin-top:18px;display:inline-block;background:var(--mint);border-left:4px solid var(--teal);
+    padding:10px 16px;border-radius:6px}
+  section{padding:34px 0}
+  h2{font-size:1.45rem;margin:0 0 16px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:8px;height:26px;background:var(--teal);border-radius:4px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
+  /* 影片 */
+  video{width:100%;border-radius:12px;background:#000;display:block}
+  .note{font-size:.9rem;color:var(--muted);margin-top:8px}
+  /* 三大關鍵 */
+  .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .key{background:var(--paper);border-top:5px solid var(--teal);border-radius:12px;padding:20px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .key .no{color:var(--teal);font-weight:700;font-size:.9rem}
+  .key h3{margin:.1em 0;font-size:1.3rem}
+  .key .q{color:var(--teal-dark);font-weight:600;margin:0 0 8px}
+  .key ul{margin:0;padding-left:1.2em}
+  .ex{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:#24545b}
+  /* 照片洗牌 */
+  .shuffle-area{display:grid;grid-template-columns:minmax(260px,1fr) 1fr;gap:28px;align-items:center}
+  @media (max-width:760px){.shuffle-area{grid-template-columns:1fr}}
+  .stack{position:relative;width:min(92vw,420px);aspect-ratio:4/4.3;margin:10px auto 0;cursor:pointer;
+    -webkit-tap-highlight-color:transparent}
+  .polaroid{position:absolute;inset:0;margin:auto;width:86%;height:fit-content;background:#fff;
+    padding:12px 12px 0;border-radius:4px;box-shadow:0 10px 26px rgba(31,58,64,.18),0 2px 6px rgba(31,58,64,.12);
+    user-select:none;will-change:transform}
+  .polaroid img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:2px;pointer-events:none}
+  .polaroid figcaption{padding:12px 4px 16px;text-align:center;font-size:.95rem;color:var(--ink)}
+  .hint{text-align:center;color:var(--muted);font-size:.9rem;margin-top:14px}
+  /* 流程 */
+  .flow{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .flow li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:14px 16px 14px 62px;position:relative}
+  .flow li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;
+    background:var(--teal);color:#fff;font-weight:700;display:grid;place-items:center}
+  .flow b{color:var(--teal-dark)}
+  /* 表格 */
+  table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:12px;overflow:hidden;font-size:.97rem}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:var(--mint);color:var(--teal-dark)}
+  tr:last-child td{border-bottom:none}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media (max-width:760px){.two{grid-template-columns:1fr}}
+  .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .tool h4{margin:0 0 4px;color:var(--teal-dark)}
+  .tool p{margin:0;font-size:.95rem}
+  footer{padding:30px 0 50px;color:var(--muted);font-size:.88rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Ocean Acidification ・ 100-Minute Workshop ・ 2026/12/03</div>
+  <h1>Three Keys to Scientific Writing<br>科學寫作三大關鍵</h1>
+  <p class="sub">星期四雙語課程｜英語文法 × 科學寫作</p>
+  <div class="goal"><b>Learning goal：</b>Use grammar to describe experiments and explain results.<br>用英文文法描述實驗、解釋結果。</div>
+</header>
+
+<section>
+  <h2>課堂精華：科學報告為什麼用被動語態？</h2>
+  <div class="card">
+    <video controls playsinline preload="metadata" poster="images/photo_6201.jpg">
+      <source src="video/30s_passive_voice.mp4" type="video/mp4">
+    </video>
+    <p class="note">30 秒課堂片段：The pH was measured.——「誰量的不重要，重點是我們要量那個東西。」</p>
+  </div>
+</section>
+
+<section>
+  <h2>課堂剪影</h2>
+  <div class="shuffle-area">
+    <div>
+      <div class="stack" id="stack" role="button" tabindex="0" aria-label="點一下換下一張照片">
+        <figure class="polaroid"><img src="images/photo_6201.jpg" alt="老師在投影幕前講解科學寫作三大關鍵"><figcaption>開場：Three Keys to Scientific Writing</figcaption></figure>
+        <figure class="polaroid"><img src="images/photo_6205.jpg" alt="學生戴耳機用手機觀看教學影片並寫學習單"><figcaption>戴上耳機，自己的步調看影片</figcaption></figure>
+        <figure class="polaroid"><img src="images/photo_6204.jpg" alt="老師在旁指導學生完成學習單"><figcaption>邊聽邊寫 WSQ 學習單</figcaption></figure>
+        <figure class="polaroid"><img src="images/photo_6207.jpg" alt="老師到各組巡視引導"><figcaption>老師巡視、個別引導</figcaption></figure>
+        <figure class="polaroid"><img src="images/photo_6210.jpg" alt="老師和學生一起確認答案"><figcaption>一起確認答案</figcaption></figure>
+      </div>
+      <p class="hint">👆 點一下照片，換下一張</p>
+    </div>
+    <div class="card">
+      <p style="margin-top:0">這堂課把前幾週做過的<b>海洋酸化實驗</b>（檸檬酸、二氧化碳、石灰水、pH）變成英文寫作的素材。學生先認識文法關鍵詞，再看影片自學、完成學習單，最後分組練習把因果句排出正確順序。</p>
+      <p style="margin-bottom:0">課程最終目標：每位學生完成一份<b>英文實驗報告</b>，可直接放進學習歷程檔案。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>三大關鍵 Three Keys</h2>
+  <div class="keys">
+    <div class="key"><div class="no">01</div><h3>Tense 時態</h3><p class="q">When did it happen?</p>
+      <ul><li>現在簡單式 → 科學事實<br><span class="ex">CO₂ dissolves in water.</span></li>
+          <li>過去簡單式 → 做過的實驗步驟<br><span class="ex">We measured the pH.</span></li></ul></div>
+    <div class="key"><div class="no">02</div><h3>Voice 語態</h3><p class="q">Who or what is the focus?</p>
+      <ul><li>主動 active：<span class="ex">I love you.</span></li>
+          <li>被動 passive：be + p.p.<br><span class="ex">The pH was measured.</span></li>
+          <li>執行者不重要、不明顯時用被動，<i>by someone</i> 可省略</li></ul></div>
+    <div class="key"><div class="no">03</div><h3>Cause and Effect 因果</h3><p class="q">Why did it happen?</p>
+      <ul><li>連接詞與轉折語：because, so, therefore, due to</li>
+          <li><span class="ex">CO₂ dissolved in water, so the pH decreased.</span></li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>教學流程</h2>
+  <ol class="flow">
+    <li><b>時態複習</b>：現在簡單式寫科學事實（<span class="ex">The sun rises in the east.</span>），過去簡單式寫實驗步驟。</li>
+    <li><b>語態入門</b>：voice 在字典裡是「聲音」，在文法裡是「語態」。從 <span class="ex">I was hit by John.</span> 講到科學寫作的 <span class="ex">The pH was measured.</span></li>
+    <li><b>10 個關鍵詞抽籤問答</b>：用 ClassDojo 隨機抽人，被抽到的舉手、同班同學站起來，最晚站起來的回答。</li>
+    <li><b>影片自學＋WSQ 學習單</b>：到 Google Classroom 開啟「Active and passive voice」影片，可重聽、放慢速度，邊看邊寫。</li>
+    <li><b>對答案與討論</b>：<span class="ex">The child was rescued.</span> 為什麼比 <span class="ex">Somebody rescued the child.</span> 自然？新聞標題為什麼常用被動？</li>
+    <li><b>因果關係單字庫</b>：22 個來自實驗的單字，例如 citric acid、lime water、cloudy（實驗中是「混濁的」）。</li>
+    <li><b>分組句子重組 Sentence Scramble</b>：依實驗組別，用 iPad 拖拉排出 12 句因果句，限時 10 分鐘。</li>
+    <li><b>收尾</b>：繳回學習單，到 Google Classroom 填寫前測問卷。</li>
+  </ol>
+</section>
+
+<section>
+  <div class="two">
+    <div>
+      <h2>科學寫作 10 個關鍵詞</h2>
+      <table>
+        <tr><th>English</th><th>中文</th></tr>
+        <tr><td>active voice</td><td>主動語態</td></tr>
+        <tr><td>passive voice</td><td>被動語態</td></tr>
+        <tr><td>subject</td><td>主詞（SVO 的 S）</td></tr>
+        <tr><td>verb</td><td>動詞</td></tr>
+        <tr><td>object</td><td>受詞（另有「物體」「反對」之意）</td></tr>
+        <tr><td>action</td><td>動作</td></tr>
+        <tr><td>doer</td><td>動作執行者</td></tr>
+        <tr><td>tense</td><td>時態</td></tr>
+        <tr><td>be verb</td><td>be 動詞（is, are, was, were）</td></tr>
+        <tr><td>past participle</td><td>過去分詞（p.p.）</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2>實驗單字庫（節選）</h2>
+      <table>
+        <tr><th>English</th><th>中文</th></tr>
+        <tr><td>citric acid</td><td>檸檬酸</td></tr>
+        <tr><td>carbon dioxide</td><td>二氧化碳</td></tr>
+        <tr><td>calcium carbonate</td><td>碳酸鈣</td></tr>
+        <tr><td>lime water</td><td>石灰水</td></tr>
+        <tr><td>sea water</td><td>海水</td></tr>
+        <tr><td>pH</td><td>酸鹼值</td></tr>
+        <tr><td>acid / acidic</td><td>酸／酸的</td></tr>
+        <tr><td>cloudy ↔ clear</td><td>混濁的 ↔ 清澈的</td></tr>
+        <tr><td>dissolve</td><td>溶解</td></tr>
+        <tr><td>decrease</td><td>減少</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>使用的數位工具</h2>
+  <div class="tools">
+    <div class="tool"><h4>PowerPoint</h4><p>投影講解三大關鍵與例句。</p></div>
+    <div class="tool"><h4>ClassDojo</h4><p>在 iPad 上隨機抽學生回答，畫面同步投影，讓全班保持專注。</p></div>
+    <div class="tool"><h4>Google Classroom</h4><p>發布教學影片、各組句子重組活動連結與前測問卷。</p></div>
+    <div class="tool"><h4>教學影片＋WSQ 學習單</h4><p>Watch–Summarize–Question：看影片、整理重點、提出問題。</p></div>
+    <div class="tool"><h4>iPad 協作</h4><p>分組拖拉句子片段完成句子重組，時間到由老師關閉編輯權限。</p></div>
+  </div>
+</section>
+
+<footer>2026/12/03 星期四雙語課程｜英語文法 × 科學寫作　・　學生個人資料已隱去</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+(function () {
+  const stack = document.getElementById('stack');
+  let cards = Array.from(stack.querySelectorAll('.polaroid'));
+  // 依照片在堆疊中的順序給角度與小位移（0 = 最上面）
+  const pose = i => ({
+    rotation: [-3, 5, -7, 4, -5][i % 5],
+    x: [0, 10, -12, 14, -8][i % 5],
+    y: [0, 6, 10, 14, 18][i % 5]
+  });
+  function layout(animate) {
+    cards.forEach((c, i) => {
+      c.style.zIndex = cards.length - i;
+      const p = pose(i);
+      animate ? gsap.to(c, { ...p, duration: 0.45, ease: 'power2.out' }) : gsap.set(c, p);
+    });
+  }
+  layout(false);
+  let busy = false;
+  function shuffle() {
+    if (busy) return; busy = true;
+    const top = cards[0];
+    gsap.timeline({ onComplete: () => { busy = false; } })
+      .to(top, { x: '120%', rotation: 18, duration: 0.38, ease: 'power2.in' })
+      // 飛出後：換到最底層，其他照片補位、它自己滑回堆疊最底下
+      .add(() => { cards.push(cards.shift()); layout(true); })
+      .to({}, { duration: 0.45 });
+  }
+  stack.addEventListener('click', shuffle);
+  stack.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); shuffle(); } });
+})();
+</script>
+</body>
+</html>
